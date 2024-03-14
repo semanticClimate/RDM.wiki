@@ -6,9 +6,11 @@ The process is in development - March 2024.
 
 ## Cataloging Colab Notebooks
 
-Objective: Be able to find Notebooks; Notebooks make sense to users; Notebooks have a checklist QA process before deposit - code runs, follow guidance; Notebooks contributors are attributed; Notebooks enter the scientific record.
+Objectives: Be able to find Notebooks; Notebooks make sense to users; Notebooks have a checklist QA process before deposit - code runs, follow guidance; Notebooks contributors are attributed; Notebooks enter the scientific record.
 
-### Cataloging workflow testsing
+### Cataloging workflow testing
+
+Example test: https://github.com/semanticClimate/colab-dict_chapter_climate_hackathon
 
   - Zenodo deposit as GitHub repository
   - Using software citation as CITATION.cff
